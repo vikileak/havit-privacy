@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete your account — HavIt</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .badge svg { width: 16px; height: 16px; flex-shrink: 0; }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .subtitle { color: #6b7280; font-size: 15px; margin-bottom: 40px; }
+    .card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 .icon { font-size: 18px; }
+    p { color: #374151; font-size: 15px; }
+    p + p { margin-top: 10px; }
+    ul { color: #374151; font-size: 15px; padding-left: 20px; }
+    ul li { margin-bottom: 4px; }
+    a { color: #2e7d32; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      color: #9ca3af;
+      font-size: 13px;
+      margin-top: 48px;
+    }
+    .footer a { color: #9ca3af; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>
+      </svg>
+      Account deletion
+    </div>
+
+    <h1>Delete your HavIt account</h1>
+    <p class="subtitle">HavIt: Personal Inventory &nbsp;·&nbsp; by Viktor Leongard &nbsp;·&nbsp; Last updated November 27, 2026</p>
+
+    <div class="card">
+      <h2><span class="icon">📱</span> In the app (fastest)</h2>
+      <ul>
+        <li>Open HavIt and sign in.</li>
+        <li>Go to <strong>Settings</strong>.</li>
+        <li>Tap <strong>Delete account</strong> and confirm.</li>
+      </ul>
+      <p style="margin-top: 10px;">Your account and data are deleted right away. If the app asks you to sign in again first, sign out, sign back in, and repeat the steps.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">✉️</span> Without the app</h2>
+      <p>Email <a href="mailto:f94tb7p9sx@privaterelay.appleid.com?subject=HavIt%20account%20deletion">f94tb7p9sx@privaterelay.appleid.com</a> with the subject <strong>HavIt account deletion</strong>, from the email address you use to sign in to HavIt (for Sign in with Apple with a hidden email, tell us so and we will help you confirm the account).</p>
+      <p>We delete the account and its data within 30 days and reply when it is done.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🗑️</span> What is deleted</h2>
+      <ul>
+        <li>Your HavIt account (sign-in, name and email address)</li>
+        <li>All inventory items and their details</li>
+        <li>Your shopping list</li>
+        <li>Your saved products and prices</li>
+        <li>References to your item photos</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="icon">🗂️</span> What is kept, and for how long</h2>
+      <ul>
+        <li><strong>Item photos</strong> are stored only on your phone, in the HavIt album of your photo library. We never had a copy. Delete the album in your Photos app if you no longer want them.</li>
+        <li><strong>Usage statistics and crash reports</strong> are not linked to your account, so they cannot be found by account. Firebase keeps them for a limited time under its own retention rules and then removes them.</li>
+        <li><strong>Advertising data</strong> is held by Unity LevelPlay and its partners, tied to your device rather than your account. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank">Unity's privacy policy</a> to ask them about it. On your phone you can reset the advertising ID at any time.</li>
+        <li>We keep nothing else after deletion.</li>
+      </ul>
+    </div>
+
+    <p class="footer">© 2026 HavIt &nbsp;·&nbsp; <a href="index.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms &amp; Conditions</a></p>
+  </div>
+</body>
+</html>
